@@ -1,0 +1,40 @@
+/* style.css */
+body {
+  font-family: Helvetica, sans-serif;
+  margin: 0;
+  color: #1f1a17;
+  background: #f5f1eb;
+  line-height: 1.6;
+}
+
+header, section {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 2rem 1rem;
+}
+
+h1, h2 {
+  line-height: 1.2;
+  color: #1f1a17;
+}
+
+p {
+  color: #3d342d;
+}
+
+.bar-label {
+  pointer-events: none;
+}
+
+#growth-chart, #materials-chart, #wear-chart {
+  margin-top: 1rem;
+  min-height: 300px;
+}
+
+#materials-chart {
+  margin-top: 1.5rem;
+}
+
+#materials-chart svg {
+  overflow: visible;
+}
